@@ -1,0 +1,378 @@
+<!doctype html><html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101b32"><title>Project Intelligence Demo v1.3.2</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f5f7fb;color:#17243a;font:14px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}.top{background:#101b32;color:white;padding:18px 17px 15px;position:sticky;top:0;z-index:2}.topline{display:flex;justify-content:space-between;align-items:center}.brand{font-weight:800;font-size:16px}.brand small{display:block;font-size:9px;letter-spacing:1.4px;color:#9eabc1;margin-top:4px}.dummy{font-size:9px;color:#b6e0d0;border:1px solid #446b65;padding:5px 8px;border-radius:20px}.project{margin-top:17px;color:#b5c0d1;font-size:11px}.project b{color:white}.tabs{display:flex;gap:7px;overflow-x:auto;overflow-y:hidden;padding:12px 12px 10px;background:#fff;border-bottom:1px solid #e7ebf2;position:sticky;top:65px;z-index:2}.tabs a{display:block;flex:0 0 auto;white-space:nowrap;text-decoration:none;border:1px solid #e3e8f0;background:#fff;color:#64738a;border-radius:20px;padding:8px 11px;font-size:10px;font-weight:650}.tabs a:focus{background:#1c3153;color:white;border-color:#1c3153}.tabs button{flex:0 0 auto;white-space:nowrap;border:1px solid #e3e8f0;background:#fff;color:#64738a;border-radius:20px;padding:8px 11px;font-size:10px}.tabs button.active{background:#1c3153;color:white;border-color:#1c3153}.wrap{padding:18px 13px 35px;max-width:760px;margin:auto}.eyebrow{font-size:9px;letter-spacing:1.3px;color:#8a96a8;font-weight:700}h1{font-size:24px;margin:6px 0;color:#17243a}h2{font-size:13px;margin:22px 0 10px}.sub{font-size:11px;color:#8793a5;line-height:1.5}.notice{background:#fff7e8;border:1px solid #f1dfbf;color:#8b652d;border-radius:9px;padding:11px;margin:15px 0;font-size:10px;line-height:1.5}.rag,.card,.panel{background:white;border:1px solid #e8edf3;border-radius:11px;padding:14px;margin-bottom:10px}.raghead{display:flex;justify-content:space-between;align-items:center}.raghead strong{color:#ad772f;font-size:17px}.pill{font-size:9px;background:#fff0d8;color:#986b2f;padding:5px 8px;border-radius:6px}.dims{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:15px}.dim{border-left:1px solid #edf0f5;padding-left:7px;font-size:9px;color:#8490a2}.dim b{display:block;color:#34445d;margin-top:6px;font-size:10px}.dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:4px}.red{background:#d66b6b}.amber{background:#e2ac52}.green{background:#58a88d}.metrics{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.card{margin:0;padding:12px}.card span{font-size:10px;color:#8793a5}.card strong{display:block;font-size:22px;margin:7px 0 3px}.card small{font-size:9px;color:#b37b3b}.panel h3{font-size:12px;margin:0 0 12px}.bars{display:flex;align-items:end;gap:10px;height:125px;border-bottom:1px solid #e9edf3;padding:5px 4px 0}.barpair{height:100%;display:flex;align-items:end;gap:3px;flex:1;justify-content:center;position:relative}.bar{width:12px;border-radius:4px 4px 0 0;background:#7189b8}.bar.alt{background:#e6a45c}.barlabel{position:absolute;bottom:-18px;font-size:8px;color:#8995a7}.legend{font-size:9px;color:#8491a4;margin-top:25px}.legend i{display:inline-block;width:7px;height:7px;border-radius:2px;margin:0 4px 0 10px}.events{display:flex;gap:10px;padding:10px 0;border-top:1px solid #eff2f6}.date{background:#f1f4f9;border-radius:7px;padding:7px;text-align:center;font-weight:700}.date small{display:block;font-size:8px;color:#8b97a9}.events b{font-size:10px}.events small{display:block;color:#8b97a9;font-size:9px;margin-top:4px}.issue{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #eff2f6;padding:12px 0;font-size:10px;gap:8px}.issue b{color:#6c83b1;display:block;margin-bottom:4px}.issue small{color:#929daf}.status{border-radius:5px;padding:5px 7px;font-size:8px;white-space:nowrap;background:#edf2fb;color:#6079a7}.status.done{background:#eaf5f0;color:#398a70}.status.todo{background:#f1f2f5;color:#7d8798}.dq{display:flex;align-items:center;gap:9px;border-top:1px solid #eff2f6;padding:12px 0}.dq b{font-size:10px}.dq small{display:block;color:#929daf;font-size:9px;margin-top:4px}.dqcode{background:#edf2fa;color:#6a82ae;border-radius:6px;padding:7px;font-size:10px;font-weight:800}.foot{font-size:8px;color:#9aa5b5;text-align:center;padding:22px 0}.hide{display:none}main:has(section:target) section{display:none!important}main:has(section:target) section:target{display:block!important}main:has(section:target) #overview:not(:target){display:none!important}@media(min-width:600px){.metrics{grid-template-columns:repeat(3,1fr)}.wrap{padding:25px}.top{padding-left:max(18px,calc((100% - 720px)/2))}.tabs{padding-left:max(12px,calc((100% - 720px)/2))}}
+
+/* Typography refinement v0.1.1: stronger contrast and slightly heavier text */
+body{font-weight:500}
+h1{font-weight:750;letter-spacing:-.45px}
+h2,h3{font-weight:700}
+.sub{font-weight:500;color:#69778c}
+.eyebrow{font-weight:750;color:#718097}
+.top,.brand{font-weight:700}
+.project{font-weight:600}
+.tabs button{font-weight:650}
+.notice{font-weight:550}
+.raghead strong{font-weight:800}
+.dim{font-weight:600;color:#65748a}
+.dim b{font-weight:750}
+.card span{font-weight:650;color:#68778d}
+.card strong{font-weight:750}
+.card small{font-weight:650}
+.panel{font-weight:500}
+.events b,.issue b,.dq b{font-weight:700}
+.events small,.issue small,.dq small{font-weight:550;color:#758298}
+.status,.pill,.dummy{font-weight:750}
+.legend,.foot{font-weight:600}
+
+.card{cursor:pointer;touch-action:manipulation;transition:transform .12s ease,border-color .12s ease}
+.card:focus-visible{outline:3px solid #9bb4df;outline-offset:2px}
+.card:hover{border-color:#b9c8df;transform:translateY(-1px)}
+.kpidetail{background:#f8faff;border:1px solid #cfd9e8;border-radius:11px;padding:14px;margin:12px 0 4px}
+.kpidetail-head{display:flex;justify-content:space-between;align-items:center}
+.kpidetail-head h3{font-size:14px;margin:5px 0 0}
+.kpidetail-head button{border:0;background:#e9eef6;color:#42536d;border-radius:8px;width:30px;height:30px;font-size:20px}
+.kpi-evidence{font-size:11px;line-height:1.7;color:#40516b;margin:10px 0}
+.kpi-evidence ul{padding-left:18px;margin:6px 0}
+.kpi-note{display:block;color:#7b8798;font-size:9px;line-height:1.5;border-top:1px solid #e1e7f0;padding-top:9px}
+
+.kpi-native{cursor:pointer;touch-action:manipulation}
+.kpi-native summary{list-style:none;display:block}
+.kpi-native summary::-webkit-details-marker{display:none}
+.kpi-native summary:after{content:"＋ Detalii";display:block;color:#6d83a8;font-size:9px;font-weight:700;margin-top:8px}
+.kpi-native[open] summary:after{content:"－ Închide"}
+.kpi-explain{border-top:1px solid #e9edf3;padding-top:10px;margin:10px 0 0;color:#46566e;font-size:10px;line-height:1.6}
+
+.page-actions{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.action{border:1px solid #dce4ef;background:#f6f8fb;color:#344967;border-radius:8px;padding:9px 12px;font-size:10px;font-weight:700}
+.action.primary{background:#1c3153;color:#fff;border-color:#1c3153}
+.field{display:block;margin:10px 0;color:#65748a;font-size:10px;font-weight:650}
+.field input,.field select{display:block;width:100%;margin-top:6px;padding:11px;border:1px solid #dce4ef;border-radius:8px;background:#fff;color:#26364e;font-size:12px}
+.step{display:flex;gap:9px;align-items:center;padding:10px 0;border-bottom:1px solid #edf0f5;font-size:10px}
+.step b{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:#eaf0f8;color:#506a95}
+.table-wrap{overflow-x:auto}.data-table{width:100%;border-collapse:collapse;font-size:10px;min-width:510px}.data-table th,.data-table td{text-align:left;padding:10px 8px;border-bottom:1px solid #edf0f5;white-space:nowrap}.data-table th{color:#78869a;font-weight:700;background:#f8fafd}
+.tag{display:inline-block;border-radius:5px;padding:4px 6px;background:#edf2fa;color:#5c7298;font-size:8px;font-weight:700}
+.tag.warn{background:#fff1d9;color:#966c2e}.tag.ok{background:#eaf5f0;color:#398a70}.tag.bad{background:#fbecec;color:#b55e5e}
+.menu-note{font-size:9px;color:#8793a5;margin-top:12px;line-height:1.5}
+@media(min-width:600px){.tabs{flex-wrap:wrap;overflow:visible}}
+.data-table td b{color:#526e9d}.panel .dq>div{flex:1}.panel .dq .tag{flex:0 0 auto}.metrics .card{min-width:0}\n
+.timeline{position:relative;margin:8px 0 4px;padding-left:16px;border-left:2px solid #dce4ef}
+.tl-item{position:relative;padding:0 0 20px 16px}
+.tl-item:before{content:'';position:absolute;left:-23px;top:4px;width:10px;height:10px;border-radius:50%;background:#7189b8;border:3px solid #fff;box-shadow:0 0 0 1px #cbd5e3}
+.tl-date{font-size:12px;color:#71809a;margin-bottom:5px}
+.tl-body{display:grid;grid-template-columns:1fr auto;gap:5px 8px;align-items:center}
+.tl-body small{grid-column:1 / -1;color:#71809a}
+.tl-body a{grid-column:1 / -1;font-size:12px;color:#5875a7;text-decoration:none;font-weight:650}
+.data-table small{display:block;color:#71809a;font-weight:400;margin-top:2px}
+
+
+.notification{display:flex;gap:10px;align-items:flex-start;padding:13px 0;border-bottom:1px solid #edf0f5}
+.notification:last-child{border-bottom:0}
+.nicon{width:28px;height:28px;flex:0 0 28px;border-radius:9px;background:#edf2f8;color:#5875a7;display:grid;place-items:center;font-weight:800}
+.nicon.warn{background:#fff2dc;color:#b77924}
+.nbody{flex:1;min-width:0}.nbody b{display:block;font-size:14px}.nbody small{display:block;color:#71809a;margin-top:4px;line-height:1.4}.nmeta{display:block;font-size:11px;color:#929db0;margin-top:6px}
+.actions{margin-top:14px}.actions button{border:0;border-radius:10px;padding:11px 15px;background:#5875a7;color:white;font-weight:700}
+
+
+/* Evidențierea ecranului curent în meniul S01–S14 */
+body:has(#s01:target) .tabs a[href="#s01"],
+body:has(#s02:target) .tabs a[href="#s02"],
+body:has(#s03:target) .tabs a[href="#s03"],
+body:has(#overview:target) .tabs a[href="#overview"],
+body:has(#scope:target) .tabs a[href="#scope"],
+body:has(#effort:target) .tabs a[href="#effort"],
+body:has(#sprint:target) .tabs a[href="#sprint"],
+body:has(#quality:target) .tabs a[href="#quality"],
+body:has(#events:target) .tabs a[href="#events"],
+body:has(#data:target) .tabs a[href="#data"],
+body:has(#notifications:target) .tabs a[href="#notifications"],
+body:has(#reports:target) .tabs a[href="#reports"],
+body:has(#compare:target) .tabs a[href="#compare"],
+body:has(#admin:target) .tabs a[href="#admin"],
+body:not(:has(main section:target)) .tabs a[href="#overview"] {
+  background:#1c3153;
+  color:#fff;
+  border-color:#1c3153;
+  box-shadow:0 2px 7px rgba(28,49,83,.22);
+}
+.tabs a:focus-visible{outline:2px solid #e6a45c;outline-offset:2px}
+
+</style></head><body><header class="top"><div class="topline"><div class="brand">Project Intelligence<small>FAZA 1 · PROTOTIP WEB · v1.3.2</small></div><span class="dummy">● DUMMY DATA</span></div><div class="project">PROIECT ACTIV · <b>DEMO – Project Atlas</b></div></header><nav class="tabs" id="tabs">
+<a href="#s01">S01 Demo user</a><a href="#s02">S02 Project</a><a href="#s03">S03 Setup</a>
+<a href="#overview">S04 Overview</a><a href="#scope">S05 Scope</a><a href="#effort">S06 Effort</a>
+<a href="#sprint">S07 Sprint</a><a href="#quality">S08 Bugs</a><a href="#events">S09 Events</a>
+<a href="#data">S10 Data Quality</a><a href="#notifications">S11 Alerts</a><a href="#reports">S12 Reports</a>
+<a href="#compare">S13 A/B</a><a href="#admin">S14 Admin</a></nav><main class="wrap"><div class="menu-note">Navigare MVP · S01–S14 · glisează meniul orizontal pentru toate ecranele</div>
+<section id="overview"><div class="eyebrow">PROJECT ATLAS · SPRINT 5</div><h1>Project overview</h1><p class="sub">Imagine consolidată asupra scope-ului, efortului, livrării și calității.</p><div class="notice"><b>Mod DEMO – date fictive.</b> Valorile sunt ilustrative și nu provin din Jira sau dintr-un proiect real.</div><div class="rag"><div class="raghead"><div><div class="eyebrow">STATUS GENERAL</div><strong>● ATENȚIE</strong></div><span class="pill">RAG 4D</span></div><p class="sub">Statusul general este recalculat din efort, carry-over, termene și calitate; orice dimensiune cu date insuficiente este semnalată.</p><div class="dims"><div class="dim"><i class="dot amber"></i>Efort<b>Galben</b></div><div class="dim"><i class="dot amber"></i>Carry-over<b>Galben</b></div><div class="dim"><i class="dot green"></i>Termene<b>Verde</b></div><div class="dim"><i class="dot amber"></i>Calitate<b>Galben</b></div></div></div><div class="notice" id="overview-coherence" aria-live="polite"><b>Coerență DEMO:</b> Scope 87 issue-uri; Effort OE 1.100 h, Work logged 920 h, Remaining 320 h, EAC 1.240 h; carry-over 11/50 = 22%; Bugs '+(d.bugs===null?'N/A':fmt(d.bugs))+'/'+(d.scope===null?'N/A':fmt(d.scope))+' = '+bugRateText+', dintre care 1 critic/blocker.</div>
+<div class="panel" id="engine-panel">
+  <div class="raghead"><div><div class="eyebrow">V1.3.2 · MOTOR CENTRAL DE DATE</div><h3 style="margin:5px 0 0">Date DEMO editabile</h3></div><span class="tag ok">CALCUL LIVE</span></div>
+  <p class="sub">Modifică valorile de mai jos. Efortul, carry-over-ul, livrarea sprintului și bug rate se recalculează automat la fiecare schimbare, local, fără server și fără Jira. Datele se salvează local în browserul acestui dispozitiv. Nu se transmit pe internet.</p>
+  <div class="metrics">
+    <label class="field">Original Estimate (h)<input id="in-oe" type="number" min="0" step="1" value="1100"></label>
+    <label class="field">Work logged (h)<input id="in-work" type="number" min="0" step="1" value="920"></label>
+    <label class="field">Remaining (h)<input id="in-rem" type="number" min="0" step="1" value="320"></label>
+    <label class="field">Carry-over (issue-uri)<input id="in-carry" type="number" min="0" step="1" value="11"></label>
+    <label class="field">Issue-uri eligibile<input id="in-eligible" type="number" min="0" step="1" value="50"></label>
+    <label class="field">Buguri critice / blocker<input id="in-critical" type="number" min="0" step="1" value="1"></label>
+    <label class="field">Sprint · Commitment (SP)<input id="in-commit" type="number" min="0" step="1" value="34"></label>
+    <label class="field">Sprint · Completed (SP)<input id="in-completed" type="number" min="0" step="1" value="25"></label>
+    <label class="field">Sprint · Adăugat ulterior (SP)<input id="in-added" type="number" min="0" step="1" value="5"></label>
+    <label class="field">Buguri totale<input id="in-bugs" type="number" min="0" step="1" value="12"></label>
+    <label class="field">Issue-uri incluse în scope<input id="in-scope" type="number" min="0" step="1" value="87"></label>
+  </div>
+  <div class="page-actions"><button class="action primary" type="button" onclick="window.recalculate()">Recalculează indicatorii</button><button class="action" type="button" onclick="window.resetDemo()">Resetează valorile DEMO</button></div>
+  <div id="engine-result" class="kpi-explain" aria-live="polite">Motor local v1.2 activ: indicatorii calculați folosesc aceleași valori în Overview și Effort. Persistența este locală, numai în acest browser/dispozitiv; nu există sincronizare între dispozitive sau conectare Jira.</div>
+</div>
+<h2>Indicatori cheie</h2><div class="metrics"><details class="card kpi-native"><summary><span>Scope</span><strong id="kpi-scope">87</strong><small id="kpi-scope-sub">issue-uri · 6 epics</small></summary><p class="kpi-explain">87 issue-uri incluse în analiză; 6 epics. Issue-urile excluse sunt ținute separat. Lista de issue-uri este disponibilă în modulul Scope.</p></details><details class="card kpi-native"><summary><span>EAC</span><strong id="kpi-eac">1.240 h</strong><small id="kpi-eac-sub">+12,7% față de OE</small></summary><p class="kpi-explain" id="kpi-eac-explain">EAC = Work logged + Remaining. Valorile se actualizează din motorul central de date.</p></details><details class="card kpi-native"><summary><span>Carry-over</span><strong id="kpi-carry">22%</strong><small id="kpi-carry-sub">11 din 50 issue-uri eligibile</small></summary><p class="kpi-explain" id="kpi-carry-explain">Carry-over = issue-uri reportate / issue-uri eligibile. Valorile se actualizează din motorul central de date.</p></details><details class="card kpi-native"><summary><span>Velocity</span><strong>32 SP</strong><small>ultimul sprint închis</small></summary><p class="kpi-explain">32 Story Points finalizate în ultimul sprint închis. Valoare demonstrativă, nu prognoză individuală.</p></details><details class="card kpi-native"><summary><span>Buguri critice</span><strong id="kpi-critical">1</strong><small>necesită atenție</small></summary><p class="kpi-explain">1 bug critic / blocker deschis; pragul RAG pentru calitate este galben la 1–2. Prag RAG din specificație: 0 = verde; 1–2 = galben; cel puțin 3 = roșu.</p></details><details class="card kpi-native"><summary><span>Data Quality</span><strong>2</strong><small>reguli cu severitate mare</small></summary><p class="kpi-explain">2 reguli cu severitate mare; 7 issue-uri afectate; 3 KPI afectați. Raportul se generează în continuare, iar KPI-urile afectate sunt marcate incomplete.</p></details></div>
+<h2>Efort estimat vs. EAC</h2><div class="panel"><div class="bars"><div class="barpair"><i class="bar" style="height:55%"></i><i class="bar alt" style="height:59%"></i><small class="barlabel">S1</small></div><div class="barpair"><i class="bar" style="height:64%"></i><i class="bar alt" style="height:68%"></i><small class="barlabel">S2</small></div><div class="barpair"><i class="bar" style="height:67%"></i><i class="bar alt" style="height:73%"></i><small class="barlabel">S3</small></div><div class="barpair"><i class="bar" style="height:73%"></i><i class="bar alt" style="height:82%"></i><small class="barlabel">S4</small></div><div class="barpair"><i class="bar" style="height:77%"></i><i class="bar alt" style="height:87%"></i><small class="barlabel">S5</small></div><div class="barpair"><i class="bar" style="height:80%"></i><i class="bar alt" style="height:90%"></i><small class="barlabel">S6</small></div></div><div class="legend"><i style="background:#7189b8"></i>OE <i style="background:#e6a45c"></i>EAC</div></div>
+<h2>Events & milestones</h2><div class="panel"><div class="events"><div class="date">01<small>IAN</small></div><div><b>Sprint 5 – în desfășurare</b><small>21.12.2026 – 01.01.2027</small></div></div><div class="events"><div class="date">15<small>IAN</small></div><div><b>Release V2.0</b><small>67% complet · 3 issue-uri overdue</small></div></div></div>
+</section>
+<section id="effort" class="hide"><div class="eyebrow">S06 · ANALIZĂ EFORT</div><h1>Effort</h1><p class="sub">Original Estimate, Worklog, Remaining și Estimate at Completion (EAC).</p>
+<div class="metrics"><div class="card"><span>Original Estimate</span><strong id="eff-oe">1.100 h</strong><small>OE de referință</small></div><div class="card"><span>Work logged</span><strong id="eff-work">920 h</strong><small>pontaj înregistrat</small></div><div class="card"><span>Remaining</span><strong id="eff-rem">320 h</strong><small>efort rămas</small></div><div class="card"><span>EAC</span><strong id="eff-eac">1.240 h</strong><small id="eff-eac-sub">+12,7% față de OE</small></div><div class="card"><span>Abatere</span><strong id="eff-var">+140 h</strong><small>EAC − OE</small></div><div class="card"><span>Acoperire estimări</span><strong id="eff-coverage">87%</strong><small>indicator DEMO · prag 80%</small></div></div>
+<h2>OE vs EAC</h2><div class="panel"><div class="bars"><div class="barpair"><div id="eff-oe-bar" class="bar" style="height:89%"></div><div id="eff-eac-bar" class="bar alt" style="height:100%"></div><span class="barlabel">Total proiect</span></div></div><div class="legend"><i style="background:#7189b8"></i><span id="eff-oe-legend">OE 1.100 h</span> <i style="background:#e6a45c"></i><span id="eff-eac-legend">EAC 1.240 h</span></div></div>
+<div class="panel"><h3>Componentele EAC</h3><div class="issue"><div><b>Work logged</b><span id="eff-work-detail">920 h înregistrate</span></div><span class="tag ok">DISPONIBIL</span></div><div class="issue"><div><b>Remaining</b><span id="eff-rem-detail">320 h estimate rămase</span></div><span class="tag ok">DISPONIBIL</span></div><div class="issue"><div><b>EAC calculat</b><span id="eff-eac-detail">1.240 h · worklog + remaining</span></div><span class="tag warn">+12,7%</span></div></div>
+<div class="panel"><h3>Reguli de interpretare</h3><div class="dq"><span class="tag">CAP-01</span><div><b>Calcul EAC</b><small>Work logged + Remaining; dacă o componentă necesară lipsește, rezultatul nu se inventează.</small></div></div><div class="dq"><span class="tag">CAP-07</span><div><b>Acoperire estimări</b><small>Sub 80% acoperire, indicatorul EAC este marcat incomplet / N/A conform regulilor aplicabile.</small></div></div></div>
+<div class="notice">Valorile sunt scenariu DEMO. Nu reprezintă o prognoză reală și nu sunt calculate din Jira.</div></section>
+<section id="sprint" class="hide"><div class="eyebrow">S07 · SPRINT DELIVERY</div><h1>Sprint delivery</h1><p class="sub">Commitment reconstruit, scope adăugat ulterior, livrare și capacitate.</p>
+<div class="metrics"><div class="card"><span>Commitment inițial</span><strong id="sprint-commit">34 SP</strong><small>snapshot la start</small></div><div class="card"><span>Completed</span><strong id="sprint-completed">25 SP</strong><small>în sprintul curent</small></div><div class="card"><span>Adăugat ulterior</span><strong id="sprint-added">5 SP</strong><small>după start</small></div><div class="card"><span>Carry-over</span><strong id="sprint-carry">22%</strong><small><span class="tag warn">Atenție</span></small></div><div class="card"><span>Realizare din commitment</span><strong id="sprint-realization">73,5%</strong><small>Completed / Commitment · calculat</small></div><div class="card"><span>Velocity</span><strong>32 SP</strong><small>medie demonstrativă</small></div></div>
+<h2>Ultimele 3 sprinturi</h2><div class="panel table-wrap"><table class="data-table"><thead><tr><th>Sprint</th><th>Commitment</th><th>Completed</th><th>Carry-over</th><th>Velocity</th></tr></thead><tbody><tr><td>S3</td><td>30 SP</td><td>27 SP</td><td>10%</td><td>29 SP</td></tr><tr><td>S4</td><td>32 SP</td><td>28 SP</td><td>13%</td><td>31 SP</td></tr><tr><td>S5</td><td>34 SP</td><td>25 SP</td><td>22%</td><td>32 SP*</td></tr></tbody></table></div>
+<div class="panel"><h3>Capacitate echipă</h3><strong style="font-size:25px;color:#399778">85%</strong><p class="sub">Utilizare estimată · scenariu DEMO; calendarul și alocările nu sunt încă editabile.</p><div style="height:7px;background:#edf1f6;border-radius:8px"><div style="height:7px;width:85%;background:#58a88d;border-radius:8px"></div></div></div>
+<div class="panel"><h3>Definiții</h3><div class="dq"><span class="tag">COMMIT</span><div><b>Commitment</b><small>Snapshot al scope-ului la începutul sprintului; nu se rescrie retroactiv.</small></div></div><div class="dq"><span class="tag">CARRY</span><div><b>Carry-over</b><small>Elemente nefinalizate raportate la commitment, conform regulii configurate.</small></div></div><div class="dq"><span class="tag">DATA</span><div><b>Predictibilitate</b><small>Indicator informativ. Sub două sprinturi închise: date insuficiente.</small></div></div></div>
+<div class="notice">*Velocity pentru sprintul activ este afișată doar ca valoare ilustrativă. În produs, sprinturile neînchise nu intră în istoricul sprinturilor închise.</div></section>
+<section id="quality" class="hide"><div class="eyebrow">S08 · BUGS & QUALITY</div><h1>Bugs & Quality</h1><p class="sub">Volum, severitate, distribuție pe epic și semnale de calitate.</p>
+<div class="metrics"><div class="card"><span>Buguri totale</span><strong id="quality-total">12</strong><small>în scope-ul demo</small></div><div class="card"><span>Critice / Blocker</span><strong id="quality-critical">1</strong><small><span class="tag bad">Deschis</span></small></div><div class="card"><span>Bug rate</span><strong id="quality-rate">13,8%</strong><small id="quality-rate-detail">12 din 87 issue-uri incluse</small></div><div class="card"><span>Redeschise</span><strong>2</strong><small>reopened</small></div><div class="card"><span>Neasignate</span><strong>1</strong><small>fără responsabil</small></div><div class="card"><span>Fără legătură Epic</span><strong>1</strong><small>necesită verificare</small></div></div>
+<h2>Buguri pe severitate</h2><div class="panel"><div class="issue"><div><b>Blocker / Critical</b><span id="quality-critical-severity">1 issue</span></div><span class="tag bad">CRITIC</span></div><div class="issue"><div><b>Alte buguri</b><span id="quality-other-severity">11 issue-uri</span></div><span class="tag">NECRITICE</span></div></div>
+<h2>Semnale de calitate</h2><div class="panel"><div class="dq"><i class="dot red"></i><div><b id="quality-critical-signal">1 bug critic deschis</b><small>Necesită atenție imediată în analiza proiectului.</small></div></div><div class="dq"><i class="dot amber"></i><div><b>2 buguri redeschise</b><small>Reopened issues; urmărite separat.</small></div></div><div class="dq"><i class="dot amber"></i><div><b>1 bug fără legătură Epic</b><small>Poate afecta analiza pe Epic.</small></div></div></div>
+<div class="panel"><h3>Calitatea datelor asociate bugurilor</h3><div class="dq"><span class="tag warn">DQ05</span><div><b>Severitate lipsă</b><small>Bugurile fără severitate afectează distribuția pe severitate.</small></div></div><div class="dq"><span class="tag warn">DQ06</span><div><b>Legătură Epic lipsă</b><small>Issue-urile fără Epic afectează agregarea pe Epic.</small></div></div></div>
+<div class="panel"><h3>Set de date DEMO comun</h3><p class="sub">Aceleași valori de bază sunt reutilizate în dashboard și în modulele detaliate.</p><div class="table-wrap"><table class="data-table"><tbody><tr><td>Scope inclus</td><td>87 issue-uri / 6 epics</td></tr><tr><td>Efort curent DEMO</td><td id="dq17-effort">OE 1.100 h · Work logged 920 h · Remaining 320 h · EAC 1.240 h</td></tr><tr><td>Carry-over</td><td>11 / 50 issue-uri eligibile = 22%</td></tr><tr><td>Calitate</td><td id="quality-common-summary">12 buguri / 87 issue-uri = 13,8% · 1 critic/blocker</td></tr></tbody></table></div></div><div class="notice">RAG pentru calitate folosește numărul de buguri Critice / Blocker: 0 verde, 1–2 galben, cel puțin 3 roșu. Date insuficiente = gri.</div></section>
+<section id="scope" class="hide"><div class="eyebrow">S05 · INVENTAR SCOPE</div><h1>Scope inventory</h1><p class="sub">Inventarul issue-urilor incluse în analiză. Datele sunt fictive; statusul original este păstrat lângă categoria internă.</p>
+<div class="metrics"><div class="card"><span>Issue-uri incluse</span><strong>87</strong><small>6 epics</small></div><div class="card"><span>Incluse în sprint</span><strong>24</strong><small>Sprint 5</small></div><div class="card"><span>Overdue</span><strong>3</strong><small>date depășite</small></div></div>
+<div class="panel"><h3>Filtre issue-uri</h3><div class="metrics">
+<label class="field">Tip<select id="scope-type"><option value="">Toate tipurile</option><option>Story</option><option>Task</option><option>Bug</option></select></label>
+<label class="field">Status<select id="scope-status"><option value="">Toate statusurile</option><option>Done</option><option>In Progress</option><option>To Do</option></select></label>
+<label class="field">Epic<select id="scope-epic"><option value="">Toate epics</option><option>AUTH</option><option>CORE</option><option>REPORT</option><option>SCOPE</option></select></label>
+</div><label class="field">Caută issue / descriere<input id="scope-search" type="search" placeholder="ex. DEMO-108"></label><p class="menu-note"><span id="scope-count">6 din 6 issue-uri afișate</span> · filtre aplicate local asupra listei DEMO.</p></div>
+<div class="panel"><h3>Lista issue-uri</h3><div class="table-wrap"><table class="data-table"><thead><tr><th>Issue</th><th>Tip / Epic</th><th>Status original</th><th>Categorie</th><th>OE</th><th>EAC</th><th>Due date</th></tr></thead><tbody id="scope-rows">
+<tr data-type="Story" data-epic="AUTH" data-status="Done"><td><b>DEMO-101</b></td><td>Story / AUTH</td><td>Done</td><td><span class="tag ok">Done</span></td><td>40h</td><td>38h</td><td>18.12</td></tr>
+<tr data-type="Story" data-epic="CORE" data-status="In Progress"><td><b>DEMO-108</b></td><td>Story / CORE</td><td>In Progress</td><td><span class="tag warn">In progress</span></td><td>60h</td><td>74h</td><td>30.12</td></tr>
+<tr data-type="Task" data-epic="REPORT" data-status="To Do"><td><b>DEMO-115</b></td><td>Task / REPORT</td><td>To Do</td><td><span class="tag">To do</span></td><td>24h</td><td>24h</td><td>05.01</td></tr>
+<tr data-type="Bug" data-epic="CORE" data-status="In Progress"><td><b>DEMO-121</b></td><td>Bug / CORE</td><td>In Progress</td><td><span class="tag warn">In progress</span></td><td>16h</td><td>22h</td><td>27.12</td></tr>
+<tr data-type="Task" data-epic="SCOPE" data-status="Done"><td><b>DEMO-127</b></td><td>Task / SCOPE</td><td>Done</td><td><span class="tag ok">Done</span></td><td>32h</td><td>30h</td><td>20.12</td></tr>
+<tr data-type="Story" data-epic="CORE" data-status="To Do"><td><b>DEMO-132</b></td><td>Story / CORE</td><td>To Do</td><td><span class="tag">To do</span></td><td>12h</td><td>N/A</td><td>08.01</td></tr>
+</tbody></table></div></div>
+<div class="panel"><h3>Element exclus / respinse</h3><div class="dq"><span class="tag">EXCLUDED</span><div><b>Issue-uri excluse din scope</b><small>Nu intră în calculele KPI; motivul excluderii trebuie păstrat.</small></div></div><div class="dq"><span class="tag warn">N/A</span><div><b>Issue-uri fără estimare EAC calculabilă</b><small>Nu se transformă NULL în zero.</small></div></div></div></section>
+<section id="data" class="hide"><div class="eyebrow">S10 · DATA QUALITY</div><h1>Data Quality</h1><p class="sub">Registrul regulilor de calitate a datelor, cu severitate, issue-uri afectate și KPI impactați.</p>
+<div class="metrics"><div class="card"><span>Reguli monitorizate</span><strong>15</strong><small>DQ01–DQ12, DQ15–DQ17</small></div><div class="card"><span>Probleme active</span><strong>4</strong><small>în scenariul DEMO</small></div><div class="card"><span>Issue-uri afectate</span><strong>9</strong><small>pot exista suprapuneri</small></div><div class="card"><span>Ultima sincronizare</span><strong>1h 35m</strong><small><span class="tag ok">RECENTĂ</span></small></div></div>
+<h2>Probleme active</h2><div class="panel table-wrap"><table class="data-table"><thead><tr><th>Regulă</th><th>Severitate</th><th>Issue-uri</th><th>Impact KPI</th><th>Stare</th></tr></thead><tbody>
+<tr><td><b>DQ01</b><small>OE lipsă</small></td><td><span class="tag bad">Major</span></td><td>3</td><td>Effort / EAC</td><td>Activă</td></tr>
+<tr><td><b>DQ05</b><small>Severitate bug lipsă</small></td><td><span class="tag warn">Moderate</span></td><td>2</td><td>Bugs by severity</td><td>Activă</td></tr>
+<tr><td><b>DQ06</b><small>Epic link lipsă</small></td><td><span class="tag warn">Moderate</span></td><td>1</td><td>Scope by Epic / Quality</td><td>Activă</td></tr>
+<tr><td><b>DQ16</b><small>Calendar incomplet</small></td><td><span class="tag warn">Moderate</span></td><td>3</td><td>Capacity / Sprint</td><td>Activă</td></tr>
+</tbody></table></div>
+<h2>Toate regulile monitorizate</h2><div class="panel"><div class="dq"><span class="tag">DQ01</span><div><b>Original Estimate lipsă</b><small>Poate afecta calculele OE și EAC.</small></div><span class="tag bad">Major</span></div><div class="dq"><span class="tag">DQ02</span><div><b>Remaining Estimate lipsă / invalidă</b><small>Poate afecta EAC și efortul rămas.</small></div><span class="tag">Monitor</span></div><div class="dq"><span class="tag">DQ03</span><div><b>Worklog incomplet</b><small>Poate afecta efortul consumat.</small></div><span class="tag">Monitor</span></div><div class="dq"><span class="tag">DQ04</span><div><b>Status mapping absent / invalid</b><small>Poate afecta scope-ul și livrarea.</small></div><span class="tag">Monitor</span></div><div class="dq"><span class="tag">DQ05</span><div><b>Severity lipsă la bug</b><small>Afectează distribuția bugurilor pe severitate.</small></div><span class="tag warn">Moderate</span></div><div class="dq"><span class="tag">DQ06</span><div><b>Epic link lipsă</b><small>Afectează agregările pe Epic.</small></div><span class="tag warn">Moderate</span></div><div class="dq"><span class="tag">DQ07–DQ11</span><div><b>Alte verificări de integritate</b><small>Regulile sunt listate în registru; detaliile și pragurile se configurează conform specificației.</small></div><span class="tag">Monitor</span></div><div class="dq"><span class="tag">DQ12</span><div><b>Date vechi / sync întârziat</b><small>Alertă dacă ultima sincronizare depășește 2 ore.</small></div><span class="tag ok">Inactivă</span></div><div class="dq"><span class="tag">DQ15</span><div><b>Regulă de degradare RAG</b><small>Problemele DQ relevante pot degrada indicatorul afectat; nu se ascund datele.</small></div><span class="tag">Control</span></div><div class="dq"><span class="tag">DQ16</span><div><b>Calendar de lucru lipsă / incomplet</b><small>Afectează calculul capacității și interpretarea sprinturilor.</small></div><span class="tag warn">Moderate</span></div><div class="dq"><span class="tag">DQ17</span><div><b>Coerență între module</b><small>Verifică dacă valorile OE, Work logged, Remaining și EAC sunt disponibile și concordante în Overview și Effort.</small></div><span id="dq17-status" class="tag">Se verifică</span></div></div>
+<div class="panel"><h3>Impact asupra KPI</h3><div class="dq"><i class="dot red"></i><div><b>Effort / EAC</b><small>Marcat incomplet sau N/A dacă lipsesc datele necesare. NULL nu este zero.</small></div></div><div class="dq"><i class="dot amber"></i><div><b>Bugs & Quality</b><small>Distribuția pe severitate poate fi incompletă dacă există buguri fără severity.</small></div></div><div class="dq"><i class="dot amber"></i><div><b>Capacity & Sprint</b><small>Capacitatea poate fi indisponibilă sau incompletă dacă calendarul nu este configurat.</small></div></div></div>
+<div class="notice"><b>DQ17 · Diagnostic:</b> <span id="dq17-detail">Se verifică valorile curente din motorul central.</span> DQ17 verifică datele curente DEMO; rapoartele istorice rămân instantanee fixe.</div>
+<div class="notice"><b>Principiu:</b> rapoartele se generează chiar dacă există probleme DQ. KPI-urile afectate sunt marcate incomplet / N/A; valorile lipsă nu sunt înlocuite cu zero. DQ12 devine activă dacă sincronizarea depășește 2 ore.</div></section>
+
+<section id="s01" class="hide"><div class="eyebrow">S01 · ACCES DEMO</div><h1>Selector utilizator demo</h1><p class="sub">Ecran disponibil numai în modul DUMMY. Selectează un profil pentru a verifica experiența și permisiunile rolului.</p><div class="notice"><b>Mod DUMMY activ.</b> Într-o conectare Jira reală, acest selector nu va fi afișat.</div>
+<div class="panel"><div class="issue"><div><b>demo.admin</b>Admin · configurare completă</div><span class="tag">ADMIN</span></div><div class="issue"><div><b>demo.operator</b>Report Operator · generare rapoarte</div><span class="tag">OPERATOR</span></div><div class="issue"><div><b>demo.viewer</b>Viewer · vizualizare și export</div><span class="tag">VIEWER</span></div><div class="issue"><div><b>demo.guest</b>Guest · dashboard doar</div><span class="tag">GUEST</span></div><div class="issue"><div><b>demo.noaccess</b>Viewer · acces proiect refuzat</div><span class="tag bad">NO ACCESS</span></div></div><div class="page-actions"><button class="action primary" onclick="go('s02')">Continuă la proiecte →</button></div></section>
+
+<section id="s02" class="hide"><div class="eyebrow">S02 · PROIECTE ACCESIBILE</div><h1>Selecție proiect</h1><p class="sub">Alege proiectul pentru care vrei să deschizi dashboard-ul.</p><label class="field">Caută după cheie sau nume<input placeholder="Ex. DEMO / Project Atlas" oninput="filterProjects(this.value)"></label><div id="project-list"><div class="panel project-choice"><div class="raghead"><div><b>DEMO – Project Atlas</b><div class="sub">DEMO · 87 issue-uri · 6 epics</div></div><span class="tag warn">ATENȚIE</span></div><p class="sub">Ultima sincronizare: 28.12.2026 · 14:30 · DUMMY</p><button class="action primary" onclick="go('overview')">Deschide proiect →</button></div><div class="panel project-choice"><div class="raghead"><div><b>DEMO – Project Orion</b><div class="sub">ORION · date demonstrative limitate</div></div><span class="tag">DATE INSUFICIENTE</span></div><p class="sub">Ultima sincronizare: 28.12.2026 · 14:30 · DUMMY</p><button class="action" onclick="go('overview')">Deschide proiect →</button></div></div><div class="page-actions"><button class="action" onclick="go('s03')">＋ Adaugă / configurează proiect (Admin)</button></div></section>
+
+<section id="s03" class="hide"><div class="eyebrow">S03 · CONFIGURARE ADMIN</div><h1>Setup Wizard</h1><p class="sub">Structură demonstrativă a celor 10 pași de configurare. Nu se conectează la Jira și nu salvează credențiale.</p><div class="panel"><div class="step"><b>1</b><div><strong>Conexiune Jira</strong><div class="sub">URL, autentificare și verificare conexiune</div></div><span class="tag">DUMMY</span></div><div class="step"><b>2</b><div><strong>Board</strong><div class="sub">Selectarea board-ului și a proiectului</div></div></div><div class="step"><b>3</b><div><strong>Tipuri issue și ierarhie</strong><div class="sub">Epic → Story / Task → Sub-task; tipuri excluse</div></div></div><div class="step"><b>4</b><div><strong>Mapare statusuri</strong><div class="sub">Mapare în cele 7 categorii interne</div></div></div><div class="step"><b>5</b><div><strong>Mapare câmpuri</strong><div class="sub">OE, Remaining, Worklog, Sprint, Epic, Due Date</div></div></div><div class="step"><b>6</b><div><strong>Catalog capabilități JC</strong><div class="sub">Capabilități disponibile / indisponibile</div></div></div><div class="step"><b>7</b><div><strong>Alocări</strong><div class="sub">Capacitate și disponibilitate echipă</div></div></div><div class="step"><b>8</b><div><strong>Calendar</strong><div class="sub">Zile lucrătoare și sărbători</div></div></div><div class="step"><b>9</b><div><strong>Praguri RAG</strong><div class="sub">Praguri configurabile pentru efort, carry-over, termene și calitate</div></div></div><div class="step"><b>10</b><div><strong>Unitate velocitate</strong><div class="sub">Story Points sau număr de issue-uri</div></div></div></div><div class="notice">Prototip local: pașii sunt navigabili vizual, dar validarea conexiunii, mapările și salvarea versiunilor de configurare nu sunt implementate încă.</div><div class="page-actions"><button class="action" onclick="alert('În demo, configurația nu este salvată.')">Salvează configurația (demo)</button><button class="action primary" onclick="go('overview')">Închide setup → Overview</button></div></section>
+
+<section id="events" class="hide"><div class="eyebrow">S09 · TIMELINE</div><h1>Events – cronologie</h1><p class="sub">Sprinturi și versiuni planificate, încheiate sau cu elemente restante.</p><div class="panel"><h3>Sprinturi</h3><div class="events"><div class="date">S4<small>DEC</small></div><div><b>Sprint 4 – închis</b><small>07.12–18.12.2026 · raport sprint_close arhivat</small></div><span class="tag ok">CLOSED</span></div><div class="events"><div class="date">S5<small>IAN</small></div><div><b>Sprint 5 – activ</b><small>21.12.2026–01.01.2027 · carry-over urmărit în S07</small></div><span class="tag warn">ACTIVE</span></div><div class="events"><div class="date">S6<small>IAN</small></div><div><b>Sprint 6 – următorul</b><small>04.01–15.01.2027 · planificat</small></div><span class="tag">PLANNED</span></div></div><div class="panel"><h3>Versiuni / releases</h3><div class="events"><div class="date">15<small>IAN</small></div><div><b>V2.0 Release</b><small>67% Done · 3 issue-uri overdue</small></div><span class="tag warn">RISC</span></div><div class="events"><div class="date">29<small>IAN</small></div><div><b>V2.1 Release</b><small>Dată planificată · progres nedisponibil</small></div><span class="tag">PLANIFICAT</span></div></div><div class="page-actions"><button class="action primary" onclick="go('sprint')">Detalii sprint →</button><button class="action" onclick="go('scope')">Issue-uri overdue →</button></div></section>
+
+<section id="notifications" class="hide"><div class="eyebrow">S11 · NOTIFICATIONS</div><h1>Notifications</h1><p class="sub">Alerte pentru rapoarte, sincronizare și calitatea datelor. Notificările sunt filtrabile după tip, dată și proiect.</p>
+<div class="metrics"><div class="card"><span>Notificări</span><strong>4</strong><small>în DEMO</small></div><div class="card"><span>Necesită atenție</span><strong>2</strong><small><span class="tag warn">OPEN</span></small></div><div class="card"><span>Ultima sincronizare</span><strong>1h 35m</strong><small><span class="tag ok">RECENTĂ</span></small></div></div>
+<div class="panel"><h3>Filtre</h3><div class="table-wrap"><table class="data-table"><tbody><tr><td>Tip</td><td>Rapoarte · Data Quality · Sync</td></tr><tr><td>Dată</td><td>Ultimele 7 zile</td></tr><tr><td>Proiect</td><td>PROJECT ATLAS</td></tr><tr><td>Stare</td><td>Toate</td></tr></tbody></table></div><p class="menu-note">Controalele sunt demonstrative; filtrarea efectivă va fi conectată la datele aplicației.</p></div>
+<h2>Notificări recente</h2><div class="panel">
+<div class="notification"><div class="nicon warn">!</div><div class="nbody"><b>Data Quality · DQ01</b><small>3 issue-uri fără Original Estimate. Indicatorul Effort / EAC poate fi incomplet.</small><span class="nmeta">28.12.2026 · PROJECT ATLAS · Activă</span></div><span class="tag warn">DQ</span></div>
+<div class="notification"><div class="nicon warn">!</div><div class="nbody"><b>Data Quality · DQ16</b><small>Calendar de lucru incomplet pentru 3 issue-uri / alocări. Capacitatea poate fi afectată.</small><span class="nmeta">28.12.2026 · PROJECT ATLAS · Activă</span></div><span class="tag warn">DQ</span></div>
+<div class="notification"><div class="nicon">↻</div><div class="nbody"><b>Raport săptămânal generat</b><small>Weekly report W52 este disponibil în Reports & Archive.</small><span class="nmeta">28.12.2026 · PROJECT ATLAS · Informativ</span></div><span class="tag ok">REPORT</span></div>
+<div class="notification"><div class="nicon">✓</div><div class="nbody"><b>Sincronizare Jira reușită</b><small>Ultima sincronizare s-a încheiat fără eroare.</small><span class="nmeta">28.12.2026 · PROJECT ATLAS · Informativ</span></div><span class="tag ok">SYNC</span></div>
+</div>
+<div class="panel"><h3>Tipuri de notificări</h3><div class="dq"><span class="tag">REPORT</span><div><b>Rapoarte noi / eșuate</b><small>weekly, sprint_close, catch_up și erori de generare programată.</small></div></div><div class="dq"><span class="tag">DQ</span><div><b>Probleme noi de calitate</b><small>Alertă la apariția unei probleme DQ relevante.</small></div></div><div class="dq"><span class="tag">DQ12</span><div><b>Sincronizare întârziată</b><small>Alertă când ultima sincronizare depășește două ore.</small></div></div></div>
+<div class="notice">Dacă nu există notificări, aplicația afișează mesajul „Totul e la zi”.</div></section>
+
+<section id="reports" class="hide"><div class="eyebrow">S12 · REPORTS & ARCHIVE</div><h1>Reports & Archive</h1><p class="sub">Generare manuală, rapoarte programate, export și arhivă verificată prin SHA-256.</p>
+<div class="metrics"><div class="card"><span>Rapoarte arhivate</span><strong>8</strong><small>PROJECT ATLAS</small></div><div class="card"><span>Ultimul raport</span><strong>W52</strong><small>28.12.2026</small></div><div class="card"><span>Integritate</span><strong style="color:#399778">Validă</strong><small>SHA-256 verificat</small></div></div>
+<div class="panel"><h3>Generează raport</h3><div class="table-wrap"><table class="data-table"><tbody><tr><td>Tip raport</td><td>Manual · Weekly · Sprint close · Catch-up</td></tr><tr><td>Proiect</td><td>PROJECT ATLAS</td></tr><tr><td>Perioadă</td><td>W52 · 21–28.12.2026</td></tr><tr><td>Sursă</td><td><span class="tag">DUMMY</span></td></tr></tbody></table></div><p class="menu-note">În această versiune, opțiunile descriu fluxul. Generarea reală va fi disponibilă după conectarea motorului de raportare.</p><div class="actions"><button type="button" class="primary" onclick="alert('DEMO: cererea de generare este simulată. Motorul de rapoarte va fi conectat ulterior.')">Generează raport DEMO</button></div></div>
+<h2>Arhivă rapoarte</h2><div class="panel table-wrap"><table class="data-table"><thead><tr><th>Raport</th><th>Dată</th><th>Tip</th><th>Sursă</th><th>Integritate</th></tr></thead><tbody><tr><td><b>W52</b><small>PROJECT ATLAS</small></td><td>28.12.2026</td><td>Weekly</td><td>DUMMY</td><td><span class="tag ok">SHA-256 OK</span></td></tr><tr><td><b>Sprint 6</b><small>PROJECT ATLAS</small></td><td>25.12.2026</td><td>Sprint close</td><td>DUMMY</td><td><span class="tag ok">SHA-256 OK</span></td></tr><tr><td><b>W51</b><small>PROJECT ATLAS</small></td><td>21.12.2026</td><td>Weekly</td><td>DUMMY</td><td><span class="tag ok">SHA-256 OK</span></td></tr><tr><td><b>Catch-up 20.12</b><small>PROJECT ATLAS</small></td><td>20.12.2026</td><td>Catch-up</td><td>DUMMY</td><td><span class="tag bad">INVALID</span></td></tr></tbody></table></div>
+<div class="panel"><h3>Reguli de arhivare și acces</h3><div class="dq"><span class="tag">SHA-256</span><div><b>Verificarea integrității</b><small>La deschiderea unui raport se recalculează hash-ul și se compară cu manifestul arhivei.</small></div></div><div class="dq"><span class="tag bad">INVALID</span><div><b>Hash invalid</b><small>Raportul nu poate fi deschis dacă verificarea SHA-256 eșuează.</small></div></div><div class="dq"><span class="tag">DUMMY</span><div><b>Arhivă separată</b><small>Arhiva DUMMY este separată de arhiva Jira; rapoartele din surse diferite nu se amestecă.</small></div></div><div class="dq"><span class="tag">ROLES</span><div><b>Permisiuni</b><small>Viewer și rolurile superioare pot consulta / exporta; Report Operator și Admin pot genera rapoarte.</small></div></div></div>
+<div class="notice">Rapoartele pot fi generate chiar dacă există probleme DQ. KPI-urile afectate sunt marcate incomplet / N/A, iar arhiva păstrează sursa, manifestul și hash-ul.</div></section>
+
+<section id="compare" class="hide"><div class="eyebrow">S13 · A/B COMPARISON</div><h1>Compare reports</h1><p class="sub">Compară două rapoarte arhivate din aceeași sursă și urmărește diferențele de scope, estimări, EAC și worklog.</p>
+<div class="panel"><h3>Rapoarte selectate</h3><div class="table-wrap"><table class="data-table"><tbody><tr><td>Raport A</td><td><b>W51 · 18.12.2026</b><small>PROJECT ATLAS · DUMMY</small></td></tr><tr><td>Raport B</td><td><b>W52 · 28.12.2026</b><small>PROJECT ATLAS · DUMMY</small></td></tr><tr><td>Sursă</td><td><span class="tag ok">Compatibilă · DUMMY</span></td></tr></tbody></table></div><p class="menu-note">În produs, rapoartele se selectează din arhivă. Aici este prezentat un exemplu fix.</p></div>
+<div class="metrics"><div class="card"><span>ΔEAC reconciliat</span><strong>+20 h</strong><small>W52 față de W51</small></div><div class="card"><span>Issue-uri noi</span><strong>1</strong><small>DEMO-23</small></div><div class="card"><span>Issue-uri eliminate</span><strong>0</strong><small>în comparație</small></div><div class="card"><span>Worklog corectat</span><strong>−4 h</strong><small>DEMO-07</small></div></div>
+<h2>Diferențe pe issue</h2><div class="panel table-wrap"><table class="data-table"><thead><tr><th>Issue</th><th>Modificare</th><th>ΔOE</th><th>ΔEAC reconciliat</th><th>ΔWorklog</th></tr></thead><tbody><tr><td><b>DEMO-15</b></td><td>Estimare actualizată</td><td>+10 h</td><td>+8 h</td><td>+2 h</td></tr><tr><td><b>DEMO-23</b></td><td><span class="tag ok">Issue nou</span></td><td>+16 h</td><td>+16 h</td><td>0 h</td></tr><tr><td><b>DEMO-07</b></td><td>Worklog corectat</td><td>0 h</td><td>−4 h</td><td>−4 h</td></tr></tbody></table></div>
+<div class="panel"><h3>Reconciliere</h3><div class="issue"><div><b>DEMO-15</b><small>ΔEAC +8 h</small></div><span class="tag warn">UPDATED</span></div><div class="issue"><div><b>DEMO-23</b><small>ΔEAC +16 h</small></div><span class="tag ok">NEW</span></div><div class="issue"><div><b>DEMO-07</b><small>ΔEAC −4 h · corecție worklog</small></div><span class="tag">CORRECTED</span></div><div class="notice">Total reconciliat: +8 h +16 h −4 h = +20 h ΔEAC.</div></div>
+<div class="panel"><h3>Compatibilitatea comparației</h3><div class="dq"><span class="tag ok">SAME SOURCE</span><div><b>DUMMY cu DUMMY</b><small>Comparația este permisă când rapoartele au aceeași sursă și capabilități compatibile.</small></div></div><div class="dq"><span class="tag warn">NON-HOMOGENEOUS</span><div><b>Capabilități diferite</b><small>Comparația este marcată non-homogeneous dacă rapoartele au capabilități diferite.</small></div></div><div class="dq"><span class="tag bad">BLOCKED</span><div><b>DUMMY cu Jira</b><small>Arhivele DUMMY și Jira nu se compară între ele.</small></div></div></div>
+<div class="notice">Valorile sunt preluate ca exemplu demonstrativ din scenariul de comparație W51 → W52; nu sunt date Jira reale.</div></section>
+
+<section id="admin" class="hide"><div class="eyebrow">S14 · ADMINISTRATION</div><h1>Administration</h1><p class="sub">Configurarea accesului, a rapoartelor programate, a sursei de date și a catalogului de capabilități.</p>
+<div class="metrics"><div class="card"><span>Utilizatori DEMO</span><strong>5</strong><small>roluri distincte</small></div><div class="card"><span>Proiecte configurate</span><strong>1</strong><small>PROJECT ATLAS</small></div><div class="card"><span>Sursă activă</span><strong>DUMMY</strong><small><span class="tag ok">LOCAL DEMO</span></small></div></div>
+<h2>Roles & permissions</h2><div class="panel table-wrap"><table class="data-table"><thead><tr><th>Rol</th><th>Consultare</th><th>Export</th><th>Generare</th><th>Administrare</th></tr></thead><tbody><tr><td><b>Guest</b></td><td>Limitată</td><td>—</td><td>—</td><td>—</td></tr><tr><td><b>Viewer</b></td><td><span class="tag ok">Da</span></td><td><span class="tag ok">Da</span></td><td>—</td><td>—</td></tr><tr><td><b>Report Operator</b></td><td><span class="tag ok">Da</span></td><td><span class="tag ok">Da</span></td><td><span class="tag ok">Da</span></td><td>—</td></tr><tr><td><b>Admin</b></td><td><span class="tag ok">Da</span></td><td><span class="tag ok">Da</span></td><td><span class="tag ok">Da</span></td><td><span class="tag ok">Da</span></td></tr></tbody></table></div>
+<h2>Scheduler</h2><div class="panel"><div class="dq"><span class="tag ok">ACTIVE</span><div><b>Weekly report</b><small>Programare săptămânală · livrare în arhivă.</small></div></div><div class="dq"><span class="tag ok">ACTIVE</span><div><b>Sprint close report</b><small>Generare la închiderea sprintului.</small></div></div><div class="dq"><span class="tag">CATCH-UP</span><div><b>Catch-up report</b><small>Recuperare pentru perioadele în care generarea programată a eșuat.</small></div></div><p class="menu-note">Configurarea efectivă a programărilor este rezervată rolului Admin.</p></div>
+<h2>Data Source</h2><div class="panel"><div class="dq"><span class="tag ok">LOCAL</span><div><b>Mod de rulare</b><small>DEMO local pe iOS · fără conexiune la Jira.</small></div></div><div class="dq"><span class="tag">CLOUD</span><div><b>Mod cloud</b><small>Rezervat etapei ulterioare, după aprobarea infrastructurii și a accesului.</small></div></div><div class="table-wrap"><table class="data-table"><tbody><tr><td>Server URL</td><td>Neconfigurat în DEMO</td></tr><tr><td>Credentiale</td><td>Nu sunt stocate</td></tr><tr><td>Conexiune Jira</td><td><span class="tag">Dezactivată</span></td></tr></tbody></table></div></div>
+<h2>Audit</h2><div class="panel"><div class="dq"><span class="tag">AUDIT</span><div><b>Generare rapoarte</b><small>În produs se păstrează utilizatorul, data, proiectul, tipul și rezultatul generării.</small></div></div><div class="dq"><span class="tag">AUDIT</span><div><b>Exporturi</b><small>În produs se înregistrează utilizatorul, raportul exportat și momentul acțiunii.</small></div></div><div class="dq"><span class="tag">SECURITY</span><div><b>Read-only Jira</b><small>Conexiunea Jira va folosi cont tehnic cu acces de citire; aplicația nu scrie în Jira.</small></div></div></div>
+<h2>JC capability catalog</h2><div class="panel"><div class="dq"><span class="tag">JC</span><div><b>Catalog de capabilități</b><small>Import / export catalog pentru a controla ce funcții Jira sunt disponibile proiectului.</small></div></div><div class="dq"><span class="tag">CONFIG</span><div><b>Configurare proiect</b><small>Mapările de status, issue types, câmpuri și calendar se gestionează prin Setup Wizard.</small></div></div></div>
+<div class="notice">Această pagină este o machetă de administrare. Nu modifică utilizatori, permisiuni, scheduler, surse sau setări reale.</div></section>
+
+<div class="foot">PROJECT INTELLIGENCE · DEMO v1.3.2 · DATE FICTIVE · FĂRĂ CONEXIUNE JIRA</div></main><script>
+'use strict';
+const PI_DEFAULTS={oe:1100,work:920,rem:320,carry:11,eligible:50,critical:1,commit:34,completed:25,added:5,bugs:12,scope:87};
+const PI_FIELDS={oe:'in-oe',work:'in-work',rem:'in-rem',carry:'in-carry',eligible:'in-eligible',critical:'in-critical',commit:'in-commit',completed:'in-completed',added:'in-added',bugs:'in-bugs',scope:'in-scope'};
+const PI_STORAGE='project-intelligence-demo-v1.3.2';
+const $=id=>document.getElementById(id);
+const put=(id,value)=>{const el=$(id);if(el)el.textContent=value;};
+const fmt=n=>Number(n).toLocaleString('ro-RO',{maximumFractionDigits:1});
+const pct=n=>(n*100).toLocaleString('ro-RO',{minimumFractionDigits:1,maximumFractionDigits:1})+'%';
+function readNumber(key){
+ const el=$(PI_FIELDS[key]);if(!el)return null;
+ const raw=String(el.value).trim();if(raw==='')return null;
+ const n=Number(raw);return Number.isFinite(n)&&n>=0?n:null;
+}
+function readState(){return Object.fromEntries(Object.keys(PI_FIELDS).map(k=>[k,readNumber(k)]));}
+function saveState(state){try{localStorage.setItem(PI_STORAGE,JSON.stringify(state));return true;}catch(e){return false;}}
+function loadState(){
+ try{
+  let x=JSON.parse(localStorage.getItem(PI_STORAGE)||'null');
+  // Migrare transparentă a valorilor salvate în versiunile anterioare.
+  if(!x){x=JSON.parse(localStorage.getItem('project-intelligence-demo-v1.3.1')||localStorage.getItem('project-intelligence-demo-v1.3')||localStorage.getItem('project-intelligence-demo-v1.2')||localStorage.getItem('project-intelligence-demo-v1.1')||localStorage.getItem('project-intelligence-demo-v1')||'null');}
+  if(x&&typeof x==='object')Object.keys(PI_FIELDS).forEach(k=>{
+   if(Object.prototype.hasOwnProperty.call(x,k)&&$(PI_FIELDS[k])){
+    const n=x[k]===null?'':Number(x[k]);
+    if(n===''||(Number.isFinite(n)&&n>=0))$(PI_FIELDS[k]).value=n;
+   }
+  });
+  if(x&&typeof x==='object')saveState(readState());
+ }catch(e){/* storage unavailable: keep defaults */}
+}
+function rag(value,green,yellow){return value===null?'grey':value<=green?'green':value<=yellow?'amber':'red';}
+const rank={grey:-1,green:0,amber:1,red:2};
+const ragLabel={grey:'DATE INSUFICIENTE',green:'VERDE',amber:'GALBEN',red:'ROȘU'};
+function renderEngine(){
+ const d=readState();
+ const eac=d.work===null||d.rem===null?null:d.work+d.rem;
+ const variance=eac===null||d.oe===null||d.oe===0?null:(eac-d.oe)/d.oe;
+ const carryRate=d.carry===null||d.eligible===null||d.eligible===0?null:d.carry/d.eligible;
+ const carryValid=carryRate===null||d.carry<=d.eligible;
+ const effortRag=rag(variance===null?null:variance,.10,.20);
+ const carryRag=carryValid?rag(carryRate,.15,.30):'grey';
+ const qualityRag=d.critical===null?'grey':d.critical===0?'green':d.critical<=2?'amber':'red';
+ const termsRag='green';
+ const all=[effortRag,carryRag,termsRag,qualityRag];
+ const overall=all.some(x=>x==='grey')?'grey':all.reduce((a,b)=>rank[a]>=rank[b]?a:b);
+ const eacText=eac===null?'N/A':fmt(eac)+' h';
+ const varianceText=variance===null?'N/A':(variance>=0?'+':'')+fmt((eac-d.oe))+' h ('+(variance>=0?'+':'')+pct(variance)+')';
+ const carryText=carryRate===null||!carryValid?'N/A':pct(carryRate);
+ const carryDetail=d.carry!==null&&d.eligible!==null?fmt(d.carry)+' / '+fmt(d.eligible)+' issue-uri eligibile':'date incomplete';
+ const sprintRealization=d.commit===null||d.commit===0||d.completed===null?null:d.completed/d.commit;
+ const bugRate=d.bugs===null||d.scope===null||d.scope===0?null:d.bugs/d.scope;
+ const sprintValid=sprintRealization===null||d.completed<=d.commit;
+ const sprintRealizationText=sprintRealization===null||!sprintValid?'N/A':pct(sprintRealization);
+ const bugRateText=bugRate===null?'N/A':pct(bugRate);
+
+ // Overview and shared KPIs
+ put('kpi-eac',eacText);
+ put('kpi-eac-sub',variance===null?'Date insuficiente pentru abatere':(variance>=0?'+':'')+pct(variance)+' față de OE');
+ put('kpi-carry',carryText);
+ put('kpi-carry-sub',carryDetail);
+ put('kpi-critical',d.critical===null?'N/A':fmt(d.critical));
+ put('quality-critical',d.critical===null?'N/A':fmt(d.critical));
+ put('sprint-carry',carryText);
+ put('sprint-commit',d.commit===null?'N/A':fmt(d.commit)+' SP');
+ put('sprint-completed',d.completed===null?'N/A':fmt(d.completed)+' SP');
+ put('sprint-added',d.added===null?'N/A':fmt(d.added)+' SP');
+ put('sprint-realization',sprintRealizationText);
+ put('quality-total',d.bugs===null?'N/A':fmt(d.bugs));
+ put('quality-rate',bugRateText);
+ put('quality-rate-detail',d.bugs===null||d.scope===null?'date incomplete':fmt(d.bugs)+' din '+fmt(d.scope)+' issue-uri incluse');
+ put('quality-common-summary',
+  (d.bugs===null?'N/A':fmt(d.bugs))+' buguri / '+
+  (d.scope===null?'N/A':fmt(d.scope))+' issue-uri = '+bugRateText+
+  ' · '+(d.critical===null?'N/A':fmt(d.critical))+' critic/blocker');
+ put('quality-critical-severity',d.critical===null?'N/A':fmt(d.critical)+(d.critical===1?' issue':' issue-uri'));
+ put('quality-other-severity',d.bugs===null||d.critical===null||d.bugs<d.critical?'N/A':fmt(d.bugs-d.critical)+(d.bugs-d.critical===1?' issue':' issue-uri'));
+ put('quality-critical-signal',d.critical===null?'Număr de buguri critice indisponibil':fmt(d.critical)+' buguri critice / blocker deschise');
+
+
+ put('kpi-eac-explain',`OE: ${d.oe===null?'N/A':fmt(d.oe)+' h'}; Work logged: ${d.work===null?'N/A':fmt(d.work)+' h'}; Remaining: ${d.rem===null?'N/A':fmt(d.rem)+' h'}. EAC = ${eacText}; abatere ${varianceText}.`);
+ put('kpi-carry-explain',`Carry-over: ${carryDetail}; rezultat ${carryValid?carryText:'date invalide — carry-over depășește issue-urile eligibile'}.`);
+ const coherence=$('overview-coherence');
+ if(coherence){
+  coherence.innerHTML='<b>Coerență DEMO:</b> Scope 87 issue-uri; Effort OE '+(d.oe===null?'N/A':fmt(d.oe)+' h')+', Work logged '+(d.work===null?'N/A':fmt(d.work)+' h')+', Remaining '+(d.rem===null?'N/A':fmt(d.rem)+' h')+', EAC '+eacText+'; abatere '+varianceText+'; carry-over '+carryDetail+' = '+(carryValid?carryText:'date invalide')+'; Bugs '+(d.bugs===null?'N/A':fmt(d.bugs))+'/'+(d.scope===null?'N/A':fmt(d.scope))+' = '+bugRateText+', dintre care '+(d.critical===null?'N/A':fmt(d.critical))+' critic/blocker.';
+ }
+ // Effort screen uses the same state, not duplicated constants
+ put('eff-oe',d.oe===null?'N/A':fmt(d.oe)+' h');
+ put('eff-work',d.work===null?'N/A':fmt(d.work)+' h');
+ put('eff-rem',d.rem===null?'N/A':fmt(d.rem)+' h');
+ put('eff-eac',eacText);
+ put('eff-var',eac===null||d.oe===null?'N/A':(eac-d.oe>=0?'+':'')+fmt(eac-d.oe)+' h');
+ put('eff-eac-sub',variance===null?'Date insuficiente':(variance>=0?'+':'')+pct(variance)+' față de OE');
+ put('eff-oe-legend','OE '+(d.oe===null?'N/A':fmt(d.oe)+' h'));
+ put('eff-eac-legend','EAC '+eacText);
+ put('eff-work-detail',d.work===null?'Work logged lipsă':fmt(d.work)+' h înregistrate');
+ put('eff-rem-detail',d.rem===null?'Remaining lipsă':fmt(d.rem)+' h estimate rămase');
+ put('eff-eac-detail',eac===null?'N/A · componentă lipsă':eacText+' · worklog + remaining');
+ const maxBar=Math.max(d.oe||0,eac||0,1);
+ const ob=$('eff-oe-bar'),eb=$('eff-eac-bar');
+ if(ob)ob.style.height=(d.oe===null?0:Math.max(3,d.oe/maxBar*100))+'%';
+ if(eb)eb.style.height=(eac===null?0:Math.max(3,eac/maxBar*100))+'%';
+ const effTag=document.querySelector('#effort .issue:last-child .tag');
+ if(effTag){effTag.textContent=variance===null?'N/A':(variance>=0?'+':'')+pct(variance);effTag.className='tag '+(effortRag==='red'?'bad':effortRag==='amber'?'warn':'ok');}
+ // Overall RAG and four dimensions
+ const overallEl=document.querySelector('#overview .raghead strong');
+ if(overallEl)overallEl.textContent='● '+(overall==='green'?'BINE':overall==='amber'?'ATENȚIE':overall==='red'?'RISC':'DATE INSUFICIENTE');
+ const dims=document.querySelectorAll('#overview .dims .dim');
+ dims.forEach((el,i)=>{const state=all[i];const dot=el.querySelector('.dot');if(dot)dot.className='dot '+(state==='grey'?'':state);const b=el.querySelector('b');if(b)b.textContent=ragLabel[state];});
+ // v1.2 · DQ17 cross-module consistency diagnostic.
+ const dq17=$('dq17-effort');
+ if(dq17){
+  dq17.textContent='OE '+(d.oe===null?'N/A':fmt(d.oe)+' h')+
+   ' · Work logged '+(d.work===null?'N/A':fmt(d.work)+' h')+
+   ' · Remaining '+(d.rem===null?'N/A':fmt(d.rem)+' h')+
+   ' · EAC '+eacText;
+ }
+ const dq17status=$('dq17-status');
+ const dq17detail=$('dq17-detail');
+ const dq17incomplete=(eac===null||d.oe===null||d.work===null||d.rem===null);
+ if(dq17status){
+  dq17status.textContent=dq17incomplete?'INCOMPLET':'COERENT';
+  dq17status.className='tag '+(dq17incomplete?'warn':'ok');
+ }
+ if(dq17detail){
+  dq17detail.textContent=dq17incomplete
+   ?'Verificarea nu poate fi confirmată: lipsește cel puțin o valoare necesară pentru EAC sau OE.'
+   :'OE '+fmt(d.oe)+' h; Work logged '+fmt(d.work)+' h; Remaining '+fmt(d.rem)+' h; EAC '+fmt(eac)+' h. Overview și Effort folosesc aceleași valori.';
+ }
+ // Input validation feedback: never silently coerce invalid or impossible values.
+ const carryInput=$('in-carry'),eligibleInput=$('in-eligible');
+ if(carryInput&&eligibleInput){
+  const invalid=!carryValid&&carryRate!==null;
+  carryInput.setAttribute('aria-invalid',invalid?'true':'false');
+  eligibleInput.setAttribute('aria-invalid',invalid?'true':'false');
+  carryInput.title=invalid?'Carry-over nu poate depăși numărul de issue-uri eligibile.':'';
+  eligibleInput.title=invalid?'Numărul de issue-uri eligibile trebuie să fie cel puțin egal cu carry-over.':'';
+ }
+ const result=$('engine-result');
+ if(result){
+  let msg='<b>Motor central:</b> EAC = '+(eac===null?'N/A (Work logged și Remaining sunt necesare)':eacText)+'; abatere = '+(variance===null?'N/A':varianceText)+'; carry-over = '+(!carryValid?'date invalide: carry-over depășește issue-urile eligibile':carryRate===null?'N/A':carryDetail+' ('+carryText+')')+'.';
+  msg+='<br><b>Sprint:</b> '+(sprintRealizationText==='N/A'?'date insuficiente':fmt(d.completed)+' / '+fmt(d.commit)+' SP = '+sprintRealizationText)+(sprintValid?'':' · Completed depășește Commitment')+'.';
+  msg+='<br><b>Quality:</b> Bug rate '+(bugRateText==='N/A'?'N/A':fmt(d.bugs)+' / '+fmt(d.scope)+' = '+bugRateText)+'.';
+  msg+='<br><b>RAG:</b> Efort '+ragLabel[effortRag]+' · Carry-over '+ragLabel[carryRag]+' · Termene '+ragLabel[termsRag]+' · Calitate '+ragLabel[qualityRag]+' · General '+ragLabel[overall]+'.';
+  msg+=saveState(d)?'<br>Modificările sunt salvate local pe acest dispozitiv.':'<br><b>Notă:</b> browserul nu permite salvarea locală; valorile rămân doar până la închiderea paginii.';
+  result.innerHTML=msg;
+ }
+}
+window.recalculate=renderEngine;
+window.resetDemo=function(){
+ Object.keys(PI_DEFAULTS).forEach(k=>{const el=$(PI_FIELDS[k]);if(el)el.value=PI_DEFAULTS[k];});
+ try{localStorage.removeItem(PI_STORAGE);}catch(e){}
+ renderEngine();
+};
+function filterScope(){const type=$('scope-type')?.value||'',status=$('scope-status')?.value||'',epic=$('scope-epic')?.value||'',q=($('scope-search')?.value||'').trim().toLowerCase();const rows=[...document.querySelectorAll('#scope-rows tr')];let shown=0;rows.forEach(row=>{const ok=(!type||row.dataset.type===type)&&(!status||row.dataset.status===status)&&(!epic||row.dataset.epic===epic)&&(!q||row.innerText.toLowerCase().includes(q));row.hidden=!ok;if(ok)shown++;});put('scope-count',shown+' din '+rows.length+' issue-uri afișate');}
+function filterProjects(q){document.querySelectorAll('.project-choice').forEach(x=>x.style.display=x.innerText.toLowerCase().includes(q.toLowerCase())?'':'none');}
+const issueData=[['DEMO-101','Implementare autentificare utilizatori','Done'],['DEMO-108','Dashboard principal – KPI proiect','In Progress'],['DEMO-115','Export raport săptămânal','To Do'],['DEMO-121','Corectare calcul carry-over','In Progress'],['DEMO-127','Filtrare inventar scope','Done'],['DEMO-132','Validare câmpuri estimate','To Do']];
+function init(){loadState();Object.values(PI_FIELDS).forEach(id=>{const el=$(id);if(el)el.addEventListener('input',renderEngine);});['scope-type','scope-status','scope-epic','scope-search'].forEach(id=>{const el=$(id);if(el)el.addEventListener('input',filterScope);if(el)el.addEventListener('change',filterScope);});filterScope();const issueList=$('issues');if(issueList)issueList.innerHTML=issueData.map((x,i)=>`<div class="issue" data-demo-issue="${i}"><div><b>${x[0]}</b>${x[1]}<small>Story / Task · Epic DEMO</small></div><span class="status ${x[2]==='Done'?'done':x[2]==='To Do'?'todo':''}">${x[2]}</span></div>`).join('');renderEngine();}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+</script></body></html>
